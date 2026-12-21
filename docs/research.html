@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Research | Computational Neuroscience Laboratory | Monash University</title>
+<meta name="description" content="Explore our work on brain network models, NeuroAI and psychedelics through interactive figures and selected papers.">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/research.css">
+</head>
+<body id="top" data-colour="dark">
+
+<header class="wrap">
+<a class="brand" href="index.html"><svg viewBox="-26 -26 52 52" aria-hidden="true"><defs><linearGradient id="g"><stop stop-color="#9c2740"/><stop offset=".54" stop-color="#bd542c"/><stop offset="1" stop-color="#157365"/></linearGradient></defs><ellipse rx="10" ry="23" transform="rotate(0)" fill="none" stroke="currentColor" stroke-width="1.3"/><ellipse rx="10" ry="23" transform="rotate(20)" fill="none" stroke="currentColor" stroke-width="1.3"/><ellipse rx="10" ry="23" transform="rotate(40)" fill="none" stroke="currentColor" stroke-width="1.3"/><ellipse rx="10" ry="23" transform="rotate(60)" fill="none" stroke="currentColor" stroke-width="1.3"/><ellipse rx="10" ry="23" transform="rotate(80)" fill="none" stroke="currentColor" stroke-width="1.3"/><ellipse rx="10" ry="23" transform="rotate(100)" fill="none" stroke="currentColor" stroke-width="1.3"/><ellipse rx="10" ry="23" transform="rotate(120)" fill="none" stroke="currentColor" stroke-width="1.3"/><ellipse rx="10" ry="23" transform="rotate(140)" fill="none" stroke="currentColor" stroke-width="1.3"/><ellipse rx="10" ry="23" transform="rotate(160)" fill="none" stroke="currentColor" stroke-width="1.3"/><circle r="4" fill="currentColor"/></svg>Comp-Neuro</a>
+<div class="row">
+<nav id="nav"><a aria-current="page" href="#top">Research</a><a href="people.html">People</a><a href="publications.html">Publications</a><a href="news.html">News</a><a href="resources.html">Resources</a></nav>
+<a class="pill solid" href="join-us.html">Join us</a>
+<button class="circle" id="theme" aria-label="Switch to light mode"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="4"/><path d="M12 1v4m0 14v4M1 12h4m14 0h4M4 4l3 3m10 10 3 3M4 20l3-3M17 7l3-3"/></svg></button>
+<button id="menu" aria-label="Navigation" aria-controls="nav" aria-expanded="false"><svg width="22" height="20" stroke="currentColor" stroke-width="2"><path d="M0 4H22M0 10H22M0 16H22"/></svg></button></div>
+</header>
+
+<main>
+<!-- Keep the three area names and subtitles in sync with index.html. Preserve the existing fragment IDs for shared links. --><div class="wrap"><div class="introduction"><div><div class="label">Computational Neuroscience Laboratory</div><h1>Our <span>research</span></h1></div><p>How do networks of neurons give rise to thought and experience? We study how the brain communicates, learns from feedback and responds to changes in its surroundings.</p></div><div class="tiles"><a href="#brain-networks"><div class="art"><em>01</em><div class="cut"><img src="assets/pathways.png" alt=""></div></div><b>Brain network models<i aria-hidden="true">↓</i></b></a><a href="#active-inference"><div class="art"><em>02</em><div class="cut"><img src="assets/dishbrain.png" alt=""></div></div><b>NeuroAI<i aria-hidden="true">↓</i></b></a><a href="#psychedelics"><div class="art"><em>03</em><div class="cut"><img src="assets/fmri.png" alt=""></div></div><b>Psychedelics<i aria-hidden="true">↓</i></b></a></div></div><div class="jump"><div class="wrap"><a href="#brain-networks">Brain network models</a><a href="#active-inference">NeuroAI</a><a href="#psychedelics">Psychedelics</a><a href="#top">Back to top</a></div></div>
+<section id="brain-networks"><div class="wrap"><div class="label">01 &nbsp; / &nbsp; Mechanistic and predictive brain modelling</div><h2>Brain network models</h2><div class="study"><div><h3>How does one brain region influence another?</h3><p>Two regions can become active at the same time. Does one influence the other, or do both respond to a third region? We use dynamic causal modelling (DCM) to compare these explanations. In our <i>Nature Reviews Neuroscience</i> review, Greaves et al. examine three ways to use anatomical connections to model how activity travels through brain networks.</p><p>With BrainSymphony, we ask a related question. What can a model learn by combining the anatomy of brain connections with recordings of activity over time?</p><div class="reading"><div class="label">Selected papers</div><a href="https://doi.org/10.1038/s41583-024-00881-3"><span>Structurally informed models of directed connectivity<small>Greaves et al., Nature Reviews Neuroscience, 2025, 26, 23–41</small></span></a><a href="https://arxiv.org/abs/2506.18314"><span>BrainSymphony<small>Khajehnejad et al., Nature Computational Science, In press</small></span></a><a href="https://openreview.net/forum?id=TNI4xmMH1Y#discussion"><span>BASIL-DCM for whole-brain modelling<small>Khajehnejad &amp; Habibollahi et al., NeurIPS, 2026, Equal first authors</small></span></a><a href="https://doi.org/10.1038/s44220-024-00259-5"><span>Network changes before dementia diagnosis<small>Ereira et al., Nature Mental Health, 2024</small></span></a></div></div><div class="gallery"><div class="tabs" role="group" aria-label="Brain network models figures"><button aria-pressed="true" aria-controls="brain-networks0">Three approaches</button><button aria-pressed="false" aria-controls="brain-networks1">Indirect pathways</button><button aria-pressed="false" aria-controls="brain-networks2">BrainSymphony</button><button aria-pressed="false" aria-controls="brain-networks3">Reconstruction</button></div><div class="colours"><label>Figure colours &nbsp;<select><option value="dark">Dark</option><option value="original">Original</option></select></label><small>Dark adjusts colours. Original shows published colours.</small></div><div class="panel" id="brain-networks0" ><div class="frame"><button aria-label="Enlarge Three approaches figure"><img loading="lazy" src="assets/greaves.png" alt="Three rows show Bayesian, embedded and machine learning approaches to directed connectivity."></button></div><p class="note" ><b>Where does anatomy enter the model?</b> Read across each row. Anatomical connections can inform prior beliefs about a connection’s strength, enter the equations for brain dynamics directly, or help a learning algorithm estimate directed influences.</p><span class="credit">Greaves et al., Nature Reviews Neuroscience (2025)</span></div><div class="panel" id="brain-networks1" hidden><div class="frame"><button aria-label="Enlarge Indirect pathways figure"><img loading="lazy" src="assets/pathways.png" alt="Hierarchical networks, group differences and a model using communicability to inform prior distributions."></button></div><p class="note" ><b>Beyond direct connections.</b> Two regions can influence each other through intermediate regions. The bottom row shows how a measure called communicability can account for these indirect routes when setting model priors.</p><span class="credit">Greaves et al., Nature Reviews Neuroscience (2025)</span></div><div class="panel" id="brain-networks2" hidden><div class="frame"><button aria-label="Enlarge BrainSymphony figure"><img loading="lazy" src="assets/architecture.png" alt="Three processing streams for spatial, temporal and local features converge with structural information."></button></div><p class="note" ><b>Three views of the same scan.</b> The model examines relationships between regions, changes over time and short patterns within each signal. Follow the branches to see where information about anatomy enters.</p><span class="credit">Khajehnejad et al., BrainSymphony, Fig. 1</span></div><div class="panel" id="brain-networks3" hidden><div class="frame"><button aria-label="Enlarge Reconstruction figure"><img loading="lazy" src="assets/networks.png" alt="Recorded and reconstructed activity, connectivity matrices and functional network maps."></button></div><p class="note" ><b>What survives reconstruction?</b> Compare the original and reconstructed signals, then look at the matrices below. A model can capture relationships between regions even when individual time courses differ.</p><span class="credit">Khajehnejad et al., BrainSymphony, Fig. 2</span></div></div></div></div></section>
+<section id="active-inference"><div class="wrap"><div class="label">02 &nbsp; / &nbsp; Active inference and Biological &amp; Artificial Intelligence</div><h2>NeuroAI</h2><div class="study"><div><h3>How can an action change what we learn?</h3><p>Moving closer to a faint sound helps you identify its source. Active inference gives us a way to model how an agent chooses actions that reduce uncertainty and help it reach a goal.</p><p>In NeuroAI, we use these ideas to design artificial agents that learn from feedback. We also study how living neural networks adapt to their surroundings. In DishBrain, neurons on an electrode array interact with a simulated game of Pong. Their activity moves the paddle, changing the feedback they receive.</p><div class="reading"><div class="label">Selected papers</div><a href="https://pubmed.ncbi.nlm.nih.gov/36228614/"><span>Neurons in a simulated game world<small>Kagan et al., Neuron, 2022</small></span></a><a href="https://arxiv.org/abs/2508.06980"><span>Simulating biological intelligence<small>Paul et al., Communications AI &amp; Computing, In press</small></span></a><a href="https://doi.org/10.1016/j.eswa.2024.124315"><span>On efficient computation in active inference<small>Paul et al., Expert Systems with Applications, 2024, 253, 124315</small></span></a><a href="https://openreview.net/forum?id=9XnRP4dkSG"><span>Active inference for autonomous decision-making: A practical introduction<small>Paul*, Saeed* &amp; Razi, NeurIPS 2026, Education Track, * Equal contribution</small></span></a><a href="https://doi.org/10.1038/s42003-026-10721-y"><span>Graph-based representation learning of neuronal dynamics and behavior<small>Khajehnejad et al., Communications Biology, 2026</small></span></a></div></div><div class="gallery"><div class="tabs" role="group" aria-label="NeuroAI figures"><button aria-pressed="true" aria-controls="active-inference0">DishBrain</button><button aria-pressed="false" aria-controls="active-inference1">Neural dynamics</button></div><div class="colours"><label>Figure colours &nbsp;<select><option value="dark">Dark</option><option value="original">Original</option></select></label><small>Dark adjusts colours. Original shows published colours.</small></div><div class="panel" id="active-inference0" ><div class="frame"><button aria-label="Enlarge DishBrain figure"><img loading="lazy" src="assets/dishbrain.png" alt="DishBrain electrode array, game feedback, neural recordings and models of performance."></button></div><p class="note" ><b>Trace the feedback loop.</b> The top panel shows the link between the culture and the game. The lower panels compare patterns of activity associated with different levels of performance.</p><span class="credit"><a href="https://www.nature.com/articles/s42003-026-10721-y/figures/3">Khajehnejad, Habibollahi et al., <i>Communications Biology</i> (2026), Fig. 3</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></div><div class="panel" id="active-inference1" hidden><div class="frame"><button aria-label="Enlarge Neural dynamics figure"><img loading="lazy" src="assets/dynamics.png" alt="Electrode channel embeddings across seven models, gameplay and rest comparisons, and computation time."></button></div><p class="note" ><b>Same recordings, different models.</b> Each dot represents an electrode channel. In panel a, compare how the models group channels by their activity. Panel b compares gameplay with rest. Panel c shows how computation time changes as the network grows.</p><span class="credit"><a href="https://www.nature.com/articles/s42003-026-10721-y/figures/5">Khajehnejad, Habibollahi et al., <i>Communications Biology</i> (2026), Fig. 5</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></div></div></div></div></section>
+<section id="psychedelics"><div class="wrap"><div class="label">03 &nbsp; / &nbsp; Precision neurotherapeutics</div><h2>Psychedelics</h2><div class="study"><div><h3>How does context shape a psychedelic experience?</h3><p>In PsiConnect, participants rested, meditated, listened to music and watched a film, both with and without psilocybin. We used fMRI and EEG to study how brain activity changed across these experiences.</p><p>Under psilocybin, patterns of brain activity became more distinct across contexts. We are investigating why the extent of this change varies between people and how that might inform future treatment studies.</p><div class="reading"><div class="label">Selected papers</div><a href="https://doi.org/10.1038/s41586-026-10910-z"><span>Psychedelics align brain activity with context<small>Stoliker et al., Nature, 2026</small></span></a><a href="https://doi.org/10.1101/2025.09.07.674759"><span>Effective connectivity of the human claustrum<small>Masjedi et al., Preprint</small></span></a><a href="https://doi.org/10.1038/s41380-024-02632-3"><span>Neural mechanisms of imagery under psilocybin<small>Stoliker et al., Molecular Psychiatry, 2025, 30, 1259–1266</small></span></a><a href="https://doi.org/10.1038/s41597-026-07312-1"><span>The PsiConnect dataset<small>Novelli et al., Scientific Data, 2026</small></span></a></div></div><div class="gallery"><div class="tabs" role="group" aria-label="Psychedelics figures"><button aria-pressed="true" aria-controls="psychedelics0">Animation</button><button aria-pressed="false" aria-controls="psychedelics1">fMRI</button><button aria-pressed="false" aria-controls="psychedelics2">Claustrum</button><button aria-pressed="false" aria-controls="psychedelics3">Connectivity</button><button aria-pressed="false" aria-controls="psychedelics4">EEG</button></div><div class="colours"><label>Figure colours &nbsp;<select><option value="dark">Dark</option><option value="original">Original</option></select></label><small>Dark adjusts colours. Original shows published colours.</small></div><div class="panel" id="psychedelics0" ><div class="frame"><video controls muted playsinline preload="metadata" poster="assets/psi.png" aria-label="PsiConnect trajectories" aria-describedby="key"><source src="assets/psi.webm" type="video/webm"><source src="assets/psi.mp4" type="video/mp4"></video></div><p class="note" id="key"><b>Compare the two columns.</b> Each row shows one participant, ordered from higher to lower Mystical Experience Questionnaire scores. Green marks rest, yellow meditation, pink music and blue film. Watch how clearly these colours separate under psilocybin.</p><span class="credit">Stoliker et al., PsiConnect, Nature (2026)</span></div><div class="panel" id="psychedelics1" hidden><div class="frame"><button aria-label="Enlarge fMRI figure"><img loading="lazy" src="assets/fmri.png" alt="Cortical maps and distributions of brain signals for rest, meditation, music and film."></button></div><p class="note" ><b>Compare the four rows.</b> Follow the icons from rest to film. The maps show how changes in activity and connectivity vary across the cortex with context.</p><span class="credit">Stoliker et al., PsiConnect, Nature (2026)</span></div><div class="panel" id="psychedelics2" hidden><div class="frame"><button aria-label="Enlarge Claustrum figure"><img loading="lazy" src="assets/claustrum.png" alt="Directed connections among the claustrum, thalamus, amygdala and hippocampus."></button></div><p class="note" ><b>Follow the arrows.</b> Each arrow shows the direction of an influence estimated by the model. Find the left and right claustrum (lCLA and rCLA) and compare the pathways into and out of each region.</p><span class="credit">Masjedi et al., Claustrum connectivity</span></div><div class="panel" id="psychedelics3" hidden><div class="frame"><button aria-label="Enlarge Connectivity figure"><img loading="lazy" src="assets/effective.png" alt="Four network diagrams and matrices comparing sessions with and without psilocybin."></button></div><p class="note" ><b>Read from left to right.</b> Each row shows one context. The middle matrix isolates the estimated change in directed connections between the two sessions.</p><span class="credit">Stoliker et al., PsiConnect, Nature (2026)</span></div><div class="panel" id="psychedelics4" hidden><div class="frame"><button aria-label="Enlarge EEG figure"><img loading="lazy" src="assets/eeg.png" alt="EEG scalp maps, frequency spectra and signal complexity across four experiences."></button></div><p class="note" ><b>From location to frequency.</b> The scalp maps show where signals vary, while the curves show how their power is distributed across frequencies. Compare the same condition across panels.</p><span class="credit">Stoliker et al., PsiConnect, Nature (2026)</span></div></div></div></div></section></main>
+<footer class="wrap"><div class="grid"><div><b>Computational Neuroscience Laboratory</b><p>Turner Institute for Brain and Mental Health<br>School of Psychological Sciences<br>Monash University</p></div><div><b>Contact</b><p>Monash Biomedical Imaging<br>770 Blackburn Road<br>Clayton VIC 3800, Australia</p><a href="mailto:adeel.razi@monash.edu">adeel.razi@monash.edu</a></div><div><b>Explore</b><a href="maths-in-the-brain.html">Maths in the Brain</a><a href="resources.html#psiconnect">PsiConnect</a><a href="resources.html#path-oud">Path-OUD</a><a href="join-us.html">Join us</a><a href="#top">Back to top</a></div></div></footer>
+<dialog id="zoom" aria-labelledby="title"><div class="tools"><strong id="title"></strong><button id="minus" aria-label="Zoom out">−</button><button id="plus" aria-label="Zoom in">+</button><button id="fit">Fit</button><button id="close">Close</button></div><div class="colours"><label>Figure colours &nbsp;<select><option value="dark">Dark</option><option value="original">Original</option></select></label><small>Dark adjusts colours. Original shows published colours.</small></div><div id="large" tabindex="0"><img alt=""></div></dialog>
+<script src="js/research.js"></script><!-- Copyright 2020 The Poppins Project Authors (https://github.com/itfoundry/Poppins)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+ -->
+</body></html>
