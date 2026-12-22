@@ -14,7 +14,9 @@ const nodes=[];
 for(let i=0;i<n;i++)if(v[i*4+3]<-120&&rand()<.023)nodes.push(i);
 const arcs=nodes.map(i=>[i,nodes[Math.floor(rand()*nodes.length)],rand()*190]);
 const dust=Array.from({length:850},()=>[rand()*1200,rand()*920,rand()*2]);
-function draw(){
+// While the cortex moves, each triangle is closed with lineTo: the browser's closePath() costs about 50 ms a
+// frame on this mesh. Once it stops, one exact frame with closePath() is drawn, so the resting picture is unchanged.
+function draw(moving){
  const c=Math.cos(yaw),s=Math.sin(yaw),cp=Math.cos(pitch),sp=Math.sin(pitch);
  ctx.clearRect(0,0,1200,930);
  const g=ctx.createLinearGradient(70,250,1100,640);
@@ -32,7 +34,7 @@ function draw(){
  for(let k=0;k<f.length;k+=9){
  const a=f[k],b=f[k+1],d=f[k+2];
  if(Math.floor(L[a]*5.99)!==layer)continue;
- ctx.moveTo(X[a],Y[a]);ctx.lineTo(X[b],Y[b]);ctx.lineTo(X[d],Y[d]);ctx.closePath();
+ ctx.moveTo(X[a],Y[a]);ctx.lineTo(X[b],Y[b]);ctx.lineTo(X[d],Y[d]);if(moving)ctx.lineTo(X[a],Y[a]);else ctx.closePath();
  }
  ctx.globalAlpha=[.015,.044,.10,.18,.27,.43][layer];ctx.stroke();
  if(mode===2){ctx.globalAlpha=.2+layer*.13;ctx.lineWidth=3;ctx.stroke();ctx.lineWidth=1.05}
@@ -64,8 +66,8 @@ function draw(){
  }
  ctx.globalAlpha=1;
 }
-let pending=false;
-function update(){if(!pending){pending=true;requestAnimationFrame(()=>{pending=false;draw()})}}
+let pending=false,rest=0;
+function update(){if(!pending){pending=true;requestAnimationFrame(()=>{pending=false;draw(true);clearTimeout(rest);rest=setTimeout(()=>requestAnimationFrame(()=>draw()),150)})}}
 canvas.onpointerdown=e=>{canvas.setPointerCapture(e.pointerId);drag=[e.clientX,e.clientY,yaw,pitch]};
 canvas.onpointermove=e=>{if(drag){yaw=drag[2]+(e.clientX-drag[0])*5/canvas.clientWidth;pitch=Math.max(-1.57,Math.min(1.57,drag[3]+(e.clientY-drag[1])*4/canvas.clientWidth));update()}};
 canvas.onlostpointercapture=()=>drag=null;
