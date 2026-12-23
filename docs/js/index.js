@@ -40,12 +40,12 @@ function draw(moving){
  if(mode===2){ctx.globalAlpha=.2+layer*.13;ctx.lineWidth=3;ctx.stroke();ctx.lineWidth=1.05}
  }
  for(let layer=0;layer<8;layer++){
- ctx.beginPath();
+ ctx.beginPath();ctx.globalAlpha=(layer+.45)/8;
  for(let i=0;i<n;i++){
  if(Math.floor(L[i]*7.99)!==layer)continue;
- let r=1.5+L[i]*2.8;ctx.rect(X[i]-r/2,Y[i]-r/2,r,r)
+ let r=1.5+L[i]*2.8;if(moving)ctx.fillRect(X[i]-r/2,Y[i]-r/2,r,r);else ctx.rect(X[i]-r/2,Y[i]-r/2,r,r)
  }
- ctx.globalAlpha=(layer+.45)/8;ctx.fill()
+ if(!moving)ctx.fill()
  }
  if(mode===0){
  for(let [a,b,h] of arcs){
