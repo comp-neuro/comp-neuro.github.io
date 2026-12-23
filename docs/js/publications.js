@@ -78,7 +78,7 @@ function show(){nearby.disconnect();
  for(const [,k,t,a,v,u,,cy] of rows){
  const art=make('article',entries,'','entry'),info=make('div',art),venue=make('div',info,'','venue');
  if(k!=='Paper')make('em',venue,k);
- venue.append(v+(cy?", "+cy+" citation":""));link(make('h3',info),u,t);if(u==='https://arxiv.org/abs/2506.18314'){
+ venue.append(v);link(make('h3',info),u,t);if(u==='https://arxiv.org/abs/2506.18314'){
  const authors=make('p',info,'','byauthors');
  a.split(', ').forEach((name,index)=>{
  if(index)authors.append(', ');

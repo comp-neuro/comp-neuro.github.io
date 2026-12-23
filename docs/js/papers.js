@@ -1,7 +1,7 @@
 const papers = [
+  ["2027", "In press", "Structurally informed resting-state effective connectivity", "M.D. Greaves, L. Novelli, A. Razi", "Proceedings of the National Academy of Sciences (PNAS)", "https://doi.org/10.1101/2024.04.03.587831", 1],
   ["2027", "In press", "BrainSymphony: A parameter-efficient multimodal foundation model for brain dynamics with limited data", "M. Khajehnejad*, F. Habibollahi*, D. Stoliker, A. Razi", "Nature Computational Science", "https://arxiv.org/abs/2506.18314", 1],
   ["2027", "Accepted", "RAGMO-Net: Regime-aware graph memory optimization network for EEG", "D. D. Chakladar, K. Rajwar, I. Jang, K. H. Madsen, A. Razi", "ICLR 2027", "https://openreview.net/forum?id=lcoqj6d9OS", 0],
-  ["2027", "In press", "Structurally informed resting-state effective connectivity", "M.D. Greaves, L. Novelli, A. Razi", "Proceedings of the National Academy of Sciences (PNAS)", "https://doi.org/10.1101/2024.04.03.587831", 1],
   ["2027", "In press", "A memory-based active inference model of DishBrain-like adaptive behaviour", "A. Paul, M. Khajehnejad, F. Habibollahi, B.J. Kagan, A. Razi", "Communications AI and Computing", "https://arxiv.org/abs/2508.06980", 2, "2026"],
   ["2026", "Paper", "HiGMR-Net: Hierarchical graph memory refinement network for multi-view EEG connectivity sequence learning", "D. D. Chakladar, I. Jang, A. Razi, D. C. Muchaluat-Saade, N. Zaidi", "ACM Multimedia", "https://doi.org/10.1145/3767308.3836431", 0],
   ["2026", "Paper", "BASIL-DCM: Biophysical amortized scalable inference for latent dynamic causal modeling", "M. Khajehnejad*, F. Habibollahi*, L. Novelli, A. Razi", "NeurIPS, Main Track", "https://openreview.net/forum?id=TNI4xmMH1Y#discussion", 1],
